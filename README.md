@@ -4,24 +4,13 @@ Inspired by [oneko.js](https://github.com/adryd325/oneko.js) by [@adryd325](http
 
 ## Preview
 
-<p align="center">
-  <img src="/Assets/Preview/fire-wizard.gif" alt="Fire Wizard" width="300" style="max-width:100%;"/>
-  <img src="/Assets/Preview/lightning-mage.gif" alt="Lightning Mage" width="300" style="max-width:100%;"/>
-</p>
-
-<p align="center">
-  <img src="/Assets/Preview/samurai.gif" alt="Samurai" width="300" style="max-width:100%;"/>
-  <img src="/Assets/Preview/shinobi.gif" alt="Shinobi" width="300" style="max-width:100%;"/>
-</p>
-
-<p align="center">
-  <img src="/Assets/Preview/fighter.gif" alt="Fighter" width="300" style="max-width:100%;"/>
-  <img src="/Assets/Preview/wanderer-magician.gif" alt="Wanderer Magician" width="300" style="max-width:100%;"/>
-</p>
-
-<p align="center">
-  <img src="/Assets/Preview/knight.gif" alt="Knight" width="300" style="max-width:100%;"/>
-</p>
+![demo](/Assets/Preview/fire-wizard.gif)
+![demo](/Assets/Preview/lightning-mage.gif)
+![demo](/Assets/Preview/wanderer-magician.gif)
+![demo](/Assets/Preview/fighter.gif)
+![demo](/Assets/Preview/knight.gif)
+![demo](/Assets/Preview/shinobi.gif)
+![demo](/Assets/Preview/samurai.gif)
 
 ## Using Companion.js
 
